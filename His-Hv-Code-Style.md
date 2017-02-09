@@ -156,7 +156,7 @@
 
 &emsp;&emsp;***1：Java的内部私有类会有个外部类的强引用，如图***
 
-![handleErro](/Users/AlanDan/Desktop/handleErro.png)
+![handleErro](https://github.com/AlanDan/HistoryDoc/blob/master/images/handleErro.png)
 
 &emsp;&emsp;想象一下，当Activity调用finish后，外部因为如请求网络（异步线程）发送了过来的请求，通过handleMessage进行请求，通过情况下message需要处理a的时间，那至少在a时段内，activity不会被GC掉。如果handle message中进行了一个Timer呢？想象下...
 
@@ -200,7 +200,7 @@
 *最后，请尽可能保持类干净，like：*
 
 
-![eclipse no warning](http://git.huivo.com/uploads/huivo-dev/huivobao-parents-android/9953d814dc/eclipse_no_warning.png)
+![eclipse no warning](https://github.com/AlanDan/HistoryDoc/blob/master/images/eclipse_no_warning.png)
 
 ######5）多写注释
 
@@ -208,7 +208,7 @@
 
  &emsp;&emsp;*下面是我曾经写过的示例 ：*
  
- ![annotation show](http://git.huivo.com/uploads/huivo-dev/huivobao-parents-android/d962420962/annotation_show.jpg)
+ ![annotation show](https://github.com/AlanDan/HistoryDoc/blob/master/images/annotation_show.jpg)
  
  ***Java总结：为了更健康，健壮，漂亮的代码，请大家开始良好的变成习惯，有一个好的出发点就是：想好了再去写，尽可能想到更多的扩展空间。***
  
