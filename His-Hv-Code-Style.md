@@ -156,7 +156,7 @@
 
 &emsp;&emsp;***1：Java的内部私有类会有个外部类的强引用，如图***
 
-![handleErro](http://git.huivo.com/uploads/huivo-dev/huivobao-parents-android/10be3fb262/handleErro.png)
+![handleErro](/Users/AlanDan/Desktop/handleErro.png)
 
 &emsp;&emsp;想象一下，当Activity调用finish后，外部因为如请求网络（异步线程）发送了过来的请求，通过handleMessage进行请求，通过情况下message需要处理a的时间，那至少在a时段内，activity不会被GC掉。如果handle message中进行了一个Timer呢？想象下...
 
